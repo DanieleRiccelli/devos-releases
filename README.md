@@ -13,10 +13,7 @@
   <a href="https://github.com/DanieleRiccelli/devos-releases/releases/latest"><strong>Download the latest release</strong></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/DanieleRiccelli/devos-releases/blob/main/assets/devos-promo.mp4"><img src="assets/video-poster.png" alt="Watch the DevOS video (50 seconds)" width="800"></a><br>
-  <sub>Watch the video, 50 seconds</sub>
-</p>
+https://github.com/user-attachments/assets/33ec0f35-44a0-4e0d-9ce8-19848758028c
 
 ---
 
