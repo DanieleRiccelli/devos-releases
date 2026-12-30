@@ -124,6 +124,8 @@ To check by hand, use **Check for updates** at the bottom of the Settings sideba
 
 Settings, sessions and history stay on your Mac and survive updates. DevOS itself does not need an account. Your agents and the update check use the network, and so does the phone connection if you turn it on.
 
+DevOS counts installs and updates once per version, with no identifier and nothing about your work. You can turn it off in **Settings › General**.
+
 To uninstall, quit DevOS and delete it from **Applications**.
 
 ## Good to know
